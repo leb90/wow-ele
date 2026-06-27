@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es">
-      <body className="min-h-screen" style={{ background: "linear-gradient(135deg, #0d0d0d 0%, #0a0a1a 100%)" }}>
+      <body className="min-h-screen">
         <nav className="border-b border-yellow-900/40 bg-black/60 backdrop-blur sticky top-0 z-50">
           <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
             <Link href="/" className="text-xl font-bold text-yellow-500 tracking-widest uppercase">
