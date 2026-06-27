@@ -45,7 +45,7 @@ export default function RankingPage() {
   ];
 
   return (
-    <div className="space-y-6">
+    <div className="max-w-6xl mx-auto px-4 py-8 space-y-6">
       <h1 className="text-3xl font-bold text-yellow-500">Ranking de personajes</h1>
 
       <div className="flex gap-2">

@@ -35,7 +35,7 @@ export default function RegisterPage() {
   }
 
   return (
-    <div className="max-w-md mx-auto space-y-6">
+    <div className="max-w-md mx-auto px-4 py-8 space-y-6">
       <h1 className="text-3xl font-bold text-yellow-500">Crear cuenta</h1>
       <p className="text-yellow-200/50 text-sm">
         Creá tu cuenta para jugar en WoW-Ele. El usuario y contraseña son los mismos que usás para entrar al juego.

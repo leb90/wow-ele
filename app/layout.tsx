@@ -24,7 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
           </div>
         </nav>
-        <main className="max-w-6xl mx-auto px-4 py-8">{children}</main>
+        <main>{children}</main>
         <footer className="text-center text-yellow-900/60 text-xs py-6 border-t border-yellow-900/20 mt-12">
           WoW-Ele · Servidor privado WotLK 3.3.5a · Solo para uso privado
         </footer>
